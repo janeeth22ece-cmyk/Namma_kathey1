@@ -1,0 +1,284 @@
+{
+  "heroes": [
+    {
+      "id": 1,
+      "district": "Belagavi",
+      "name_en": "Sangolli Rayanna",
+      "name_kn": "ಸಂಗೊಳ್ಳಿ ರಾಯಣ್ಣ",
+      "story_en": "Sangolli Rayanna (15 August 1796 – 26 January 1831) was a prominent warrior and revolutionary from Karnataka. He was the army chief of the Kingdom of Kittur at the time of Rani Chennamma and fought bravely against the British East India Company. He was captured through treachery and hanged by the British in 1831.",
+      "story_kn": "ಸಂಗೊಳ್ಳಿ ರಾಯಣ್ಣ (1796-1831) ಕರ್ನಾಟಕದ ಕಿತ್ತೂರು ಸಂಸ್ಥಾನದ ಪ್ರಮುಖ ಸೈನ್ಯಾಧಿಪತಿ ಮತ್ತು ಕ್ರಾಂತಿಕಾರಿ ಹೋರಾಟಗಾರ. ಇವರು ರಾಣಿ ಚೆನ್ನಮ್ಮನವರ ಕಾಲದಲ್ಲಿ ಬ್ರಿಟಿಷ್ ಈಸ್ಟ್ ಇಂಡಿಯಾ ಕಂಪನಿಯ ವಿರುದ್ಧ ಹೋರಾಡಿದರು. ಅಂತಿಮವಾಗಿ ವಿಶ್ವಾಸದ್ರೋಹದಿಂದ ಬ್ರಿಟಿಷರ ಕೈಗೆ ಸಿಕ್ಕಿಬಿದ್ದ ರಾಯಣ್ಣನವರನ್ನು 1831 ರಲ್ಲಿ ನೇಣು ಹಾಕಲಾಯಿತು.",
+      "image_name": "rayanna",
+      "latitude": 15.6322,
+      "longitude": 74.8322,
+      "quiz": [
+        {
+          "question": "Who was the leader of the Kittur army?",
+          "options": ["Sangolli Rayanna", "Tipu Sultan", "Ashoka"],
+          "answer": "Sangolli Rayanna"
+        },
+        {
+          "question": "Which empire did Rayanna serve?",
+          "options": ["Mysuru", "Kittur", "Maratha"],
+          "answer": "Kittur"
+        },
+        {
+          "question": "In which year was Rayanna hanged?",
+          "options": ["1824", "1831", "1857"],
+          "answer": "1831"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "district": "Belagavi",
+      "name_en": "Kittur Rani Chennamma",
+      "name_kn": "ಕಿತ್ತೂರು ರಾಣಿ ಚೆನ್ನಮ್ಮ",
+      "story_en": "Rani Chennamma (1778–1829) was the Queen of Kittur, a princely state in Karnataka. she was one of the first female rulers to lead an armed rebellion against the British East India Company in 1824. She is a symbol of female bravery in India.",
+      "story_kn": "ಕಿತ್ತೂರು ರಾಣಿ ಚೆನ್ನಮ್ಮ (1778-1829) ಕರ್ನಾಟಕದ ಕಿತ್ತೂರು ಸಂಸ್ಥಾನದ ರಾಣಿ. ಇವರು 1824 ರಲ್ಲಿ ಬ್ರಿಟಿಷ್ ಈಸ್ಟ್ ಇಂಡಿಯಾ ಕಂಪನಿಯ ವಿರುದ್ಧ ಸಶಸ್ತ್ರ ದಂಗೆಯನ್ನು ಮುನ್ನಡೆಸಿದ ಭಾರತದ ಮೊದಲ ಮಹಿಳಾ ಆಡಳಿತಗಾರರಲ್ಲಿ ಒಬ್ಬರು.",
+      "image_name": "chennamma",
+      "latitude": 15.5925,
+      "longitude": 74.7925,
+      "quiz": [
+        {
+          "question": "Which kingdom did Rani Chennamma rule?",
+          "options": ["Kittur", "Mysuru", "Belagavi"],
+          "answer": "Kittur"
+        },
+        {
+          "question": "When did the Kittur rebellion start?",
+          "options": ["1824", "1857", "1947"],
+          "answer": "1824"
+        },
+        {
+          "question": "Chennamma fought against which company?",
+          "options": ["French", "British East India", "Portuguese"],
+          "answer": "British East India"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "district": "Chitradurga",
+      "name_en": "Onake Obavva",
+      "name_kn": "ಓಬವ್ವ",
+      "story_en": "Onake Obavva (18th Century) was a brave woman who fought the forces of Hyder Ali single-handedly with a pestle (Onake) in the kingdom of Chitradurga. She killed many soldiers by hitting them on the head as they tried to enter the fort through a narrow hole.",
+      "story_kn": "ಓಬವ್ವ (18ನೇ ಶತಮಾನ) ಚಿತ್ರದುರ್ಗದ ಕೋಟೆಯಲ್ಲಿ ಹೈದರ್ ಅಲಿಯ ಸೈನ್ಯದ ವಿರುದ್ಧ ಒನಕೆಯಿಂದ ಏಕಾಂಗಿಯಾಗಿ ಹೋರಾಡಿದ ವೀರ ಮಹಿಳೆ. ಕಿರಿದಾದ ರಂಧ್ರದ ಮೂಲಕ ಕೋಟೆಯನ್ನು ಪ್ರವೇಶಿಸಲು ಪ್ರಯತ್ನಿಸಿದ ಅನೇಕ ಸೈನಿಕರನ್ನು ಇವರು ಸಂಹರಿಸಿದರು.",
+      "image_name": "obavva",
+      "latitude": 14.2317,
+      "longitude": 76.3994,
+      "quiz": [
+        {
+          "question": "What weapon did Obavva use?",
+          "options": ["Sword", "Pestle (Onake)", "Bow"],
+          "answer": "Pestle (Onake)"
+        },
+        {
+          "question": "Which fort did she protect?",
+          "options": ["Mysore", "Chitradurga", "Kittur"],
+          "answer": "Chitradurga"
+        },
+        {
+          "question": "Whose army did she fight?",
+          "options": ["British", "Hyder Ali", "Maratha"],
+          "answer": "Hyder Ali"
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "district": "Chitradurga",
+      "name_en": "Madakari Nayaka",
+      "name_kn": "ಮದಕರಿ ನಾಯಕ",
+      "story_en": "Madakari Nayaka was the last great ruler of the Chitradurga Nayaka clan. He was known for his exceptional bravery and military skills. During his reign, the Chitradurga fort was considered impregnable. He fought valiantly against the repeated invasions of Hyder Ali.",
+      "story_kn": "ಮದಕರಿ ನಾಯಕ ಚಿತ್ರದುರ್ಗದ ನಾಯಕ ವಂಶದ ಕೊನೆಯ ಪ್ರಸಿದ್ಧ ಅರಸ. ಇವರು ತಮ್ಮ ಅಪ್ರತಿಮ ಶೌರ್ಯ ಮತ್ತು ಸೈನ್ಯ ನಿರ್ವಹಣೆಗೆ ಹೆಸರಾಗಿದ್ದರು. ಇವರ ಕಾಲದಲ್ಲಿ ಚಿತ್ರದುರ್ಗದ ಕೋಟೆಯು ಅಭೇದ್ಯವಾಗಿತ್ತು. ಇವರು ಹೈದರ್ ಅಲಿಯ ಆಕ್ರಮಣಗಳ ವಿರುದ್ಧ ವೀರಾವೇಶದಿಂದ ಹೋರಾಡಿದರು.",
+      "image_name": "madakari_nayaka",
+      "latitude": 14.2300,
+      "longitude": 76.4000,
+      "quiz": [
+        {
+          "question": "Who was the last great ruler of Chitradurga?",
+          "options": ["Madakari Nayaka", "Tipu Sultan", "Shivappa Nayaka"],
+          "answer": "Madakari Nayaka"
+        },
+        {
+          "question": "Which fort did Madakari Nayaka defend?",
+          "options": ["Mysore", "Chitradurga", "Hampi"],
+          "answer": "Chitradurga"
+        },
+        {
+          "question": "Against whom did he fight?",
+          "options": ["British", "Hyder Ali", "Marathas"],
+          "answer": "Hyder Ali"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "district": "Mysuru",
+      "name_en": "Nalvadi Krishnaraja Wadiyar",
+      "name_kn": "ನಾಲ್ವಡಿ ಕೃಷ್ಣರಾಜ ಒಡೆಯರ್",
+      "story_en": "Nalvadi Krishnaraja Wadiyar (1884–1940) was the Maharaja of Mysore. He was known as 'Rajarshi' for his visionary leadership. He built the KRS dam, IISc, and Mysore University, making Mysore one of the most progressive states in India.",
+      "story_kn": "ನಾಲ್ವಡಿ ಕೃಷ್ಣರಾಜ ಒಡೆಯರ್ (1884-1940) ಮೈಸೂರು ಸಂಸ್ಥಾನದ ಮಹಾರಾಜರು. ಇವರ ದಾರ್ಶನಿಕ ಆಡಳಿತಕ್ಕಾಗಿ ಇವರನ್ನು 'ರಾಜರ್ಷಿ' ಎಂದು ಕರೆಯಲಾಗುತ್ತಿತ್ತು. ಇವರು ಕೆಆರ್‌ಎಸ್ ಅಣೆಕಟ್ಟು, ಐಐಎಸ್‌ಸಿ ಮತ್ತು ಮೈಸೂರು ವಿಶ್ವವಿದ್ಯಾಲಯವನ್ನು ಸ್ಥಾಪಿಸಿದರು.",
+      "image_name": "nalvadi",
+      "latitude": 12.3051,
+      "longitude": 76.6551,
+      "quiz": [
+        {
+          "question": "What title was given to Nalvadi Krishnaraja Wadiyar?",
+          "options": ["Rajarshi", "Mahatma", "Netaji"],
+          "answer": "Rajarshi"
+        },
+        {
+          "question": "Which dam did he build?",
+          "options": ["Almatti", "KRS", "Tungabhadra"],
+          "answer": "KRS"
+        },
+        {
+          "question": "Which university did he establish?",
+          "options": ["Hampi", "Bangalore", "Mysore"],
+          "answer": "Mysore"
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "district": "Mysuru",
+      "name_en": "Sir M. Visvesvaraya",
+      "name_kn": "ಸರ್ ಎಂ. ವಿಶ್ವೇಶ್ವರಯ್ಯ",
+      "story_en": "Sir Mokshagundam Visvesvaraya was a world-renowned civil engineer and the 19th Dewan of Mysore. He was the chief architect of the KRS dam and played a key role in the industrial development of Mysore. He was awarded the Bharat Ratna in 1955.",
+      "story_kn": "ಸರ್ ಎಂ. ವಿಶ್ವೇಶ್ವರಯ್ಯನವರು ವಿಶ್ವಪ್ರಸಿದ್ಧ ಸಿವಿಲ್ ಎಂಜಿನಿಯರ್ ಮತ್ತು ಮೈಸೂರು ಸಂಸ್ಥಾನದ 19ನೇ ದಿವಾನರಾಗಿದ್ದರು. ಇವರು ಕೆಆರ್‌ಎಸ್ ಅಣೆಕಟ್ಟಿನ ಮುಖ್ಯ ವಿನ್ಯಾಸಕರಾಗಿದ್ದರು ಮತ್ತು ಮೈಸೂರಿನ ಕೈಗಾರಿಕಾ ಅಭಿವೃದ್ಧಿಯಲ್ಲಿ ಪ್ರಮುಖ ಪಾತ್ರ ವಹಿಸಿದರು. ಇವರಿಗೆ 1955ರಲ್ಲಿ ಭಾರತ ರತ್ನ ಪ್ರಶಸ್ತಿ ನೀಡಲಾಯಿತು.",
+      "image_name": "visvesvaraya",
+      "latitude": 12.4273,
+      "longitude": 76.5721,
+      "quiz": [
+        {
+          "question": "Who was the chief architect of the KRS dam?",
+          "options": ["Sir M. Visvesvaraya", "C.V. Raman", "Kuvempu"],
+          "answer": "Sir M. Visvesvaraya"
+        },
+        {
+          "question": "In which year did he receive the Bharat Ratna?",
+          "options": ["1947", "1955", "1960"],
+          "answer": "1955"
+        },
+        {
+          "question": "What position did he hold in Mysore state?",
+          "options": ["Maharaja", "Dewan", "General"],
+          "answer": "Dewan"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "district": "Shivamogga",
+      "name_en": "Keladi Chennamma",
+      "name_kn": "ಕೆಳದಿ ಚೆನ್ನಮ್ಮ",
+      "story_en": "Keladi Chennamma was the Queen of the Keladi Kingdom. She is famous for providing refuge to Rajaram (son of Shivaji Maharaj) against the Mughal Emperor Aurangzeb. She fought a brave battle against the Mughal army and protected the integrity of her land.",
+      "story_kn": "ಕೆಳದಿ ಚೆನ್ನಮ್ಮ ಕೆಳದಿ ಸಂಸ್ಥಾನದ ರಾಣಿ. ಮೊಘಲ್ ಚಕ್ರವರ್ತಿ ಔರಂಗಜೇಬನ ವಿರುದ್ಧ ಶಿವಾಜಿ ಮಹಾರಾಜರ ಪುತ್ರ ರಾಜಾರಾಮರಿಗೆ ಆಶ್ರಯ ನೀಡಿದ್ದಕ್ಕಾಗಿ ಇವರು ಪ್ರಸಿದ್ಧರಾಗಿದ್ದಾರೆ. ಇವರು ಮೊಘಲ್ ಸೈನ್ಯದ ವಿರುದ್ಧ ವೀರಾವೇಶದಿಂದ ಹೋರಾಡಿದರು.",
+      "image_name": "keladi_chennamma",
+      "latitude": 14.2183,
+      "longitude": 75.0203,
+      "quiz": [
+        {
+          "question": "Whom did Keladi Chennamma protect from Aurangzeb?",
+          "options": ["Rajaram", "Shivaji", "Sambhaji"],
+          "answer": "Rajaram"
+        },
+        {
+          "question": "Which kingdom did she rule?",
+          "options": ["Keladi", "Mysuru", "Bijapur"],
+          "answer": "Keladi"
+        },
+        {
+          "question": "Against which Mughal Emperor did she fight?",
+          "options": ["Akbar", "Aurangzeb", "Shah Jahan"],
+          "answer": "Aurangzeb"
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "district": "Shivamogga",
+      "name_en": "Kuvempu",
+      "name_kn": "ಕುವೆಂಪು",
+      "story_en": "Kuppali Venkatappa Puttappa, widely known as Kuvempu, was a celebrated Kannada writer and poet. He is the first Kannada writer to receive the Jnanpith Award. He is honored as 'Rashtrakavi' and is the author of the Karnataka state anthem.",
+      "story_kn": "ಕುಪ್ಪಳ್ಳಿ ವೆಂಕಟಪ್ಪ ಪುಟ್ಟಪ್ಪ (ಕುವೆಂಪು) ಅವರು ಪ್ರಸಿದ್ಧ ಕನ್ನಡ ಸಾಹಿತಿ ಮತ್ತು ಕವಿಗಳು. ಜ್ಞಾನಪೀಠ ಪ್ರಶಸ್ತಿ ಪಡೆದ ಮೊದಲ ಕನ್ನಡ ಲೇಖಕರು ಇವರು. ಇವರನ್ನು 'ರಾಷ್ಟ್ರಕವಿ' ಎಂದು ಗೌರವಿಸಲಾಗುತ್ತದೆ ಮತ್ತು ಇವರು ಕರ್ನಾಟಕದ ನಾಡಗೀತೆಯ ಕರ್ತೃವಾಗಿದ್ದಾರೆ.",
+      "image_name": "kuvempu",
+      "latitude": 13.5139,
+      "longitude": 75.2503,
+      "quiz": [
+        {
+          "question": "Who was the first Kannada writer to get Jnanpith Award?",
+          "options": ["Kuvempu", "Bendre", "Karanth"],
+          "answer": "Kuvempu"
+        },
+        {
+          "question": "What is Kuvempu's full name?",
+          "options": ["Kuppali Venkatappa Puttappa", "K.V. Shivalingappa", "K.P. Poornachandra Tejaswi"],
+          "answer": "Kuppali Venkatappa Puttappa"
+        },
+        {
+          "question": "Which title was given to Kuvempu?",
+          "options": ["Rashtrakavi", "Rajarshi", "Gandugali"],
+          "answer": "Rashtrakavi"
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "district": "Ballari",
+      "name_en": "Sri Krishnadevaraya",
+      "name_kn": "ಶ್ರೀ ಕೃಷ್ಣದೇವರಾಯ",
+      "story_en": "Sri Krishnadevaraya was the most famous emperor of the Vijayanagara Empire (1509–1529). His reign is considered the golden age of Kannada literature and culture. He was a great warrior and a patron of arts, known for building grand monuments in Hampi.",
+      "story_kn": "ಶ್ರೀ ಕೃಷ್ಣದೇವರಾಯ ವಿಜಯನಗರ ಸಾಮ್ರಾಜ್ಯದ ಅತ್ಯಂತ ಪ್ರಸಿದ್ಧ ಚಕ್ರವರ್ತಿ (1509-1529). ಇವರ ಆಳ್ವಿಕೆಯ ಕಾಲವನ್ನು ಕನ್ನಡ ಸಾಹಿತ್ಯ ಮತ್ತು ಸಂಸ್ಕೃತಿಯ ಸುವರ್ಣ ಯುಗವೆಂದು ಪರಿಗಣಿಸಲಾಗುತ್ತದೆ. ಇವರು ಹಂಪಿಯಲ್ಲಿ ಅನೇಕ ಭವ್ಯ ಸ್ಮಾರಕಗಳನ್ನು ನಿರ್ಮಿಸಿದರು.",
+      "image_name": "krishnadevaraya",
+      "latitude": 15.3350,
+      "longitude": 76.4600,
+      "quiz": [
+        {
+          "question": "Which empire did Sri Krishnadevaraya rule?",
+          "options": ["Hoysala", "Vijayanagara", "Kadamba"],
+          "answer": "Vijayanagara"
+        },
+        {
+          "question": "Where are the monuments built by him located?",
+          "options": ["Hampi", "Mysuru", "Belur"],
+          "answer": "Hampi"
+        },
+        {
+          "question": "Which period is considered his golden age?",
+          "options": ["Art", "Literature & Culture", "Trade"],
+          "answer": "Literature & Culture"
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "district": "Ballari",
+      "name_en": "Gandugali Kumararama",
+      "name_kn": "ಗಂಡುಗಲಿ ಕುಮಾರರಾಮ",
+      "story_en": "Kumararama (1290-1320) was a legendary prince of the Kampli kingdom in present-day Ballari district. He is celebrated as a 'Gandugali' (brave warrior) for his resistance against the invasions of the Delhi Sultanate. His life and heroism are immortalized in the 'Kumararama Charite'.",
+      "story_kn": "ಕುಮಾರರಾಮ (1290-1320) ಬಳ್ಳಾರಿ ಜಿಲ್ಲೆಯ ಕಂಪ್ಲಿ ಸಂಸ್ಥಾನದ ವೀರ ರಾಜಕುಮಾರ. ದೆಹಲಿ ಸುಲ್ತಾನರ ಆಕ್ರಮಣದ ವಿರುದ್ಧ ಅಪ್ರತಿಮ ಶೌರ್ಯದಿಂದ ಹೋರಾಡಿದ ಇವರನ್ನು 'ಗಂಡುಗಲಿ ಕುಮಾರರಾಮ' ಎಂದು ಕರೆಯಲಾಗುತ್ತದೆ. ಇವರ ಶೌರ್ಯಗಾಥೆಯು 'ಕುಮಾರರಾಮ ಚರಿತೆ'ಯಲ್ಲಿ ಅಮರವಾಗಿದೆ.",
+      "image_name": "kumararama",
+      "latitude": 15.4000,
+      "longitude": 76.6000,
+      "quiz": [
+        {
+          "question": "Which kingdom did Kumararama belong to?",
+          "options": ["Kampli", "Mysuru", "Kittur"],
+          "answer": "Kampli"
+        },
+        {
+          "question": "What title was given to Kumararama?",
+          "options": ["Gandugali", "Rajarshi", "Mahatma"],
+          "answer": "Gandugali"
+        },
+        {
+          "question": "Against which Sultanate did he fight?",
+          "options": ["Delhi", "Bijapur", "Bahamani"],
+          "answer": "Delhi"
+        }
+      ]
+    }
+  ]
+}
